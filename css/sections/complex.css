@@ -1,0 +1,142 @@
+.complex {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.complex__media,
+.complex__shot {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-bg-warm);
+}
+
+.complex__media {
+  aspect-ratio: 4 / 3;
+}
+
+.complex__shot {
+  aspect-ratio: 16 / 10;
+  margin-top: var(--space-md);
+  border-radius: var(--radius-sm);
+}
+
+.complex__media img,
+.complex__shot img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+.complex--pticy .complex__media {
+  background: var(--color-tint-pticy);
+}
+
+.complex--novoe .complex__media {
+  background: var(--color-tint-novoe);
+}
+
+.complex--evropa .complex__media {
+  background: var(--color-tint-evropa);
+}
+
+.complex__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-lg);
+}
+
+.complex__place {
+  color: var(--color-bronze);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.complex__price {
+  color: var(--color-ink);
+  font-family: var(--font-serif);
+  font-size: clamp(1.7rem, 2vw, 2.1rem);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.complex__range,
+.complex__facts li {
+  color: var(--color-ink-soft);
+}
+
+.complex__facts {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.complex__actions {
+  display: grid;
+  gap: var(--space-xs);
+  margin-top: auto;
+  padding-top: var(--space-md);
+}
+
+.complex__actions .btn {
+  width: 100%;
+}
+
+.complex__summary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: var(--size-touch);
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+  list-style: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.complex__summary::-webkit-details-marker {
+  display: none;
+}
+
+.complex__spec {
+  display: grid;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.complex__spec div {
+  display: grid;
+  gap: 0.15rem;
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--color-line);
+}
+
+.complex__spec dt {
+  color: var(--color-ink-soft);
+  font-size: 0.85rem;
+}
+
+.complex__spec dd {
+  color: var(--color-ink);
+}
+
+@media (hover: hover) {
+  .complex__media img {
+    transition: transform var(--duration-slow) var(--ease-out);
+  }
+
+  .complex:hover .complex__media img {
+    transform: scale(1.04);
+  }
+}

@@ -1,4 +1,5 @@
 html {
+  overflow-x: hidden;
   background: var(--color-bg);
   color: var(--color-ink);
   font-family: var(--font-sans);
@@ -7,9 +8,17 @@ html {
 }
 
 body {
+  overflow-x: hidden;
+  padding-bottom: 5.25rem;
   background: var(--color-bg);
   color: var(--color-ink);
   font-size: 1rem;
+}
+
+@media (min-width: 48rem) {
+  body {
+    padding-bottom: 0;
+  }
 }
 
 :focus {
@@ -22,16 +31,16 @@ body {
 }
 
 ::selection {
-  background: #e4d3bf;
+  background: var(--color-select);
   color: var(--color-ink);
 }
 
 .skip-link {
   position: absolute;
-  top: 0.75rem;
-  left: 0.75rem;
-  z-index: 40;
-  padding: 0.75rem 1rem;
+  top: var(--space-sm);
+  left: var(--space-sm);
+  z-index: var(--z-skip);
+  padding: var(--space-sm) var(--space-md);
   background: var(--color-surface);
   color: var(--color-ink);
   transform: translateY(-150%);
@@ -95,7 +104,7 @@ a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 44px;
+  min-height: var(--size-touch);
   padding: 0.7rem 1.15rem;
   border: 1px solid transparent;
   border-radius: var(--radius-pill);
@@ -104,12 +113,13 @@ a {
   line-height: 1.2;
   text-align: center;
   text-decoration: none;
+  gap: 0.35rem;
   transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition);
 }
 
 .btn--primary {
   background: var(--color-bronze-dark);
-  color: #fff;
+  color: var(--color-white);
 }
 
 .btn--secondary {
@@ -125,7 +135,8 @@ a {
   text-underline-offset: 0.2em;
 }
 
-.btn:disabled {
+.btn:disabled,
+.btn[aria-busy="true"] {
   cursor: wait;
   opacity: 0.7;
 }
@@ -141,7 +152,7 @@ a {
 
 @media (hover: hover) {
   .btn--primary:hover {
-    background: #3d2c1c;
+    background: var(--color-bronze-darker);
   }
 
   .btn--secondary:hover {
@@ -200,8 +211,8 @@ a {
 
 .js .reveal {
   opacity: 0;
-  transform: translateY(12px);
-  transition: opacity 0.55s ease, transform 0.55s ease;
+  transform: translateY(0.75rem);
+  transition: opacity var(--duration-reveal) ease, transform var(--duration-reveal) ease;
 }
 
 .js .reveal.is-visible {

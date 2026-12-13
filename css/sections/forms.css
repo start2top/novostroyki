@@ -1,4 +1,25 @@
+.form-card {
+  padding: var(--space-lg);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+}
+
 .form {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.form__outcome {
+  margin: 0;
+  padding: var(--space-sm) var(--space-md);
+  background: var(--color-bronze-soft);
+  border-radius: var(--radius-sm);
+  color: var(--color-ink);
+  font-size: 0.95rem;
+}
+
+.form__fields {
   display: grid;
   gap: var(--space-md);
 }
@@ -16,9 +37,9 @@
 .field input,
 .field select {
   width: 100%;
-  min-height: 48px;
+  min-height: 3rem;
   padding: 0.7rem 0.85rem;
-  background: #fff;
+  background: var(--color-white);
   border: 1px solid var(--color-line);
   border-radius: var(--radius-sm);
 }
@@ -35,10 +56,9 @@
 
 .check {
   display: flex;
-  gap: 0.75rem;
+  gap: var(--space-sm);
   align-items: flex-start;
-  min-height: 44px;
-  cursor: pointer;
+  min-height: var(--size-touch);
 }
 
 .check input {
@@ -53,26 +73,65 @@
   display: inline;
   color: var(--color-ink);
   font-weight: 500;
+  cursor: pointer;
 }
 
 .check a {
   color: var(--color-bronze-dark);
 }
 
+.form__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.form__actions .btn--primary {
+  flex: 1 1 12rem;
+}
+
 .form__status {
   min-height: 1.4em;
+  margin: 0;
   font-size: 0.95rem;
 }
 
-.form__status--error {
+.form__status:empty {
+  min-height: 0;
+}
+
+.form__status--error,
+.form.is-error .form__status {
   color: var(--color-danger);
 }
 
-.form__status--success {
+.form__status--success,
+.form.is-success .form__status {
   color: var(--color-ok);
 }
 
-.form__status--pending {
+.form__status--pending,
+.form.is-pending .form__status {
   color: var(--color-pending);
 }
 
+.form.is-pending .btn--primary {
+  background: var(--color-bronze);
+}
+
+.form__hint {
+  margin: 0;
+  color: var(--color-ink-soft);
+  font-size: 0.9rem;
+}
+
+@media (min-width: 48rem) {
+  .form-card {
+    padding: var(--space-xl);
+  }
+
+  .form__fields {
+    grid-template-columns: 1fr 1fr;
+  }
+}

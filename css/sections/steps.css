@@ -11,15 +11,61 @@
   border-radius: var(--radius-md);
 }
 
-.step span {
+.step__index {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--size-ring);
+  height: var(--size-ring);
   color: var(--color-bronze);
   font-family: var(--font-serif);
-  font-size: 1.8rem;
+  font-size: 1.35rem;
   letter-spacing: -0.04em;
 }
 
 .step h3 {
   font-size: 1.5rem;
+}
+
+.step__ring {
+  position: absolute;
+  inset: 0;
+  width: var(--size-ring);
+  height: var(--size-ring);
+  overflow: visible;
+}
+
+.step__ring circle {
+  fill: none;
+  stroke: var(--color-bronze);
+  stroke-width: 1;
+  stroke-dasharray: var(--stroke-ring);
+  stroke-dashoffset: 0;
+  transform: rotate(-90deg);
+  transform-origin: 24px 24px;
+}
+
+.js .step__ring circle {
+  stroke-dashoffset: var(--stroke-ring);
+}
+
+.js .reveal.is-visible .step:nth-child(1) .step__ring circle {
+  animation: stroke-draw 1s var(--ease-out) 0.12s forwards;
+}
+
+.js .reveal.is-visible .step:nth-child(2) .step__ring circle {
+  animation: stroke-draw 1s var(--ease-out) 0.28s forwards;
+}
+
+.js .reveal.is-visible .step:nth-child(3) .step__ring circle {
+  animation: stroke-draw 1s var(--ease-out) 0.44s forwards;
+}
+
+@media (hover: hover) {
+  .step:hover .step__ring circle {
+    stroke: var(--color-bronze-dark);
+  }
 }
 
 @media (min-width: 64rem) {

@@ -1,0 +1,141 @@
+.nav-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: var(--size-touch);
+  height: var(--size-touch);
+  margin-left: auto;
+  border: 1px solid var(--color-line);
+  border-radius: 50%;
+  background: var(--color-surface);
+}
+
+.nav-toggle__bars,
+.nav-toggle__bars::before,
+.nav-toggle__bars::after {
+  display: block;
+  width: 1rem;
+  height: 1.5px;
+  background: var(--color-ink);
+  content: "";
+}
+
+.nav-toggle__bars {
+  position: relative;
+}
+
+.nav-toggle__bars::before,
+.nav-toggle__bars::after {
+  position: absolute;
+  left: 0;
+}
+
+.nav-toggle__bars::before {
+  top: -5px;
+}
+
+.nav-toggle__bars::after {
+  top: 5px;
+}
+
+.nav {
+  flex-basis: 100%;
+}
+
+.nav ul {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+.nav a,
+.nav__cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-touch);
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+.nav a {
+  position: relative;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0.7rem;
+  left: 0;
+  height: 1px;
+  background: var(--color-bronze);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--duration-mid) var(--ease-out);
+}
+
+.nav .nav__cta {
+  display: none;
+}
+
+.js .nav-toggle {
+  display: inline-flex;
+}
+
+.js .nav {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  z-index: 3;
+  padding: var(--space-xs) var(--space-md) 1.25rem;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-line);
+  box-shadow: var(--shadow-card);
+}
+
+.js .nav:not(.is-open) {
+  display: none;
+}
+
+.js .nav .nav__cta {
+  display: inline-flex;
+  width: 100%;
+  margin-top: var(--space-sm);
+}
+
+@media (hover: hover) {
+  .nav a:hover::after {
+    transform: scaleX(1);
+  }
+}
+
+@media (min-width: 64rem) {
+  .js .nav-toggle {
+    display: none;
+  }
+
+  .nav,
+  .js .nav,
+  .js .nav:not(.is-open) {
+    position: static;
+    display: block;
+    flex-basis: auto;
+    margin-right: auto;
+    margin-left: var(--space-xl);
+    padding: 0;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+  }
+
+  .nav ul {
+    flex-direction: row;
+    gap: 0.25rem 1.25rem;
+  }
+
+  .js .nav .nav__cta {
+    display: none;
+  }
+}

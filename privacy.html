@@ -15,15 +15,18 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/sections/header.css">
+  <link rel="stylesheet" href="css/sections/nav.css">
   <link rel="stylesheet" href="css/sections/footer.css">
-  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="css/motion.css">
+  <script src="js/boot.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#content">К содержанию</a>
+  <div class="stuck-sentinel" data-stuck-sentinel aria-hidden="true"></div>
   <header class="header">
     <div class="container header__inner">
       <a class="logo" href="index.html">
-        <img src="assets/logo.svg" width="36" height="36" alt="">
+        <img class="logo__mark" src="assets/logo.svg" width="36" height="36" alt="">
         <span>Новый Оренбург</span>
       </a>
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
@@ -39,7 +42,7 @@
         </ul>
       </nav>
       <div class="header__tools">
-        <a class="header__phone" data-phone-slot href="#" hidden>Телефон</a>
+        <a class="header__phone" data-phone-slot href="tel:" hidden>Телефон</a>
         <a class="btn btn--primary header__cta" href="index.html#podbor">Подобрать квартиру</a>
       </div>
     </div>
@@ -100,7 +103,7 @@
     <div class="container footer__grid">
       <div>
         <p class="footer__name">Новый Оренбург</p>
-        <p>Бесплатный подбор квартир в новостройках Оренбурга. Заявки передаём партнёрам.</p>
+        <p>Подбираем новостройки в Оренбурге и передаём заявки партнёрам.</p>
       </div>
       <div>
         <ul class="footer__links">
@@ -124,8 +127,6 @@
     <a class="btn btn--primary" href="index.html#podbor">Подобрать квартиру</a>
   </div>
 
-  <script src="js/config.js"></script>
-  <script src="js/menu.js"></script>
-  <script src="js/main.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

@@ -13,7 +13,7 @@
   display: flex;
   align-items: flex-start;
   gap: var(--space-sm);
-  min-height: 44px;
+  min-height: var(--size-touch);
   padding: var(--space-md) var(--space-lg);
   color: var(--color-ink);
   font-weight: 700;
@@ -26,18 +26,18 @@
 }
 
 .faq__item summary::after {
-  content: "+";
+  content: "";
+  width: 0.95rem;
+  height: 0.95rem;
   flex: 0 0 auto;
   margin-left: auto;
-  color: var(--color-bronze);
-  font-family: var(--font-serif);
-  font-size: 1.4rem;
-  font-weight: 500;
-  line-height: 1.2;
+  background: var(--color-bronze);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='black' stroke-width='1.4' stroke-linecap='square' d='M8 2.5v11M2.5 8h11'/%3E%3C/svg%3E") center / contain no-repeat;
+  transition: transform var(--duration-mid) var(--ease-out);
 }
 
 .faq__item[open] summary::after {
-  content: "–";
+  transform: rotate(45deg);
 }
 
 .faq__item p {

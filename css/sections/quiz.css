@@ -1,9 +1,5 @@
-.quiz__panel {
+.quiz.form-card {
   max-width: 44rem;
-  padding: var(--space-lg);
-  background: var(--color-surface);
-  border: 1px solid var(--color-line);
-  border-radius: var(--radius-md);
 }
 
 .quiz__progress {
@@ -70,10 +66,7 @@
 }
 
 .quiz__nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-sm);
-  margin-top: var(--space-lg);
+  margin-top: var(--space-sm);
 }
 
 .quiz__note {
@@ -81,8 +74,20 @@
   font-size: 0.92rem;
 }
 
+.js .quiz .form__hint {
+  display: none;
+}
+
+.js .quiz[data-step="5"] .form__hint {
+  display: block;
+}
+
+.quiz .form__fields {
+  grid-template-columns: 1fr;
+}
+
 @media (min-width: 48rem) {
-  .quiz__panel {
-    padding: var(--space-xl);
+  .quiz .form__fields {
+    grid-template-columns: 1fr 1fr;
   }
 }

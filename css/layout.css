@@ -13,7 +13,7 @@ section[id] {
 
 .section__head {
   max-width: var(--measure);
-  margin-bottom: var(--space-xl);
+  margin-bottom: var(--space-lg);
 }
 
 .section__lead {
@@ -21,15 +21,44 @@ section[id] {
   font-size: 1.05rem;
 }
 
-.section--tight {
+.section--follow {
   padding-top: 0;
+}
+
+.section--lead {
+  padding-bottom: var(--space-2xl);
+}
+
+.band {
+  background: var(--color-bg-warm);
+}
+
+.band--plain {
+  background: transparent;
+}
+
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+}
+
+.card--lined {
+  border: 1px solid var(--color-line);
+}
+
+.card--padded {
+  padding: var(--space-lg);
+}
+
+.lift {
+  transition: transform var(--motion), box-shadow var(--motion);
 }
 
 .chip {
   position: relative;
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
+  min-height: var(--size-touch);
   padding: 0.45rem 0.9rem;
   border: 1px solid var(--color-line);
   border-radius: var(--radius-pill);
@@ -51,7 +80,7 @@ section[id] {
 .chip[aria-pressed="true"] {
   border-color: var(--color-bronze-dark);
   background: var(--color-bronze-dark);
-  color: #fff;
+  color: var(--color-white);
 }
 
 .chip:focus-within {
@@ -65,11 +94,30 @@ section[id] {
   gap: var(--space-md);
 }
 
+.stuck-sentinel {
+  position: absolute;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .lift:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card-hover);
+  }
+}
+
 @media (min-width: 48rem) {
   .grid-2,
   .grid-4 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--space-lg);
+  }
+
+  .card--padded {
+    padding: var(--space-xl);
   }
 }
 

@@ -1,5 +1,5 @@
 dialog::backdrop {
-  background: rgba(28, 25, 22, 0.52);
+  background: var(--color-overlay);
 }
 
 html:has(dialog[open]) {
@@ -40,14 +40,14 @@ html:has(dialog[open]) {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
-  height: 44px;
+  width: var(--size-touch);
+  height: var(--size-touch);
   border: 1px solid var(--color-line);
   border-radius: 50%;
   flex: 0 0 auto;
 }
 
-.modal__text {
+.modal .form__outcome {
   margin-bottom: var(--space-md);
 }
 
@@ -62,11 +62,5 @@ html:has(dialog[open]) {
 @media (min-width: 48rem) {
   .modal__panel {
     padding: var(--space-xl);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html:has(dialog[open]) {
-    overflow: hidden;
   }
 }

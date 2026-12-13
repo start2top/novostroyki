@@ -1,5 +1,7 @@
-(function () {
-  var items = Array.prototype.slice.call(document.querySelectorAll("[data-accordion] details"));
+const ROOT = "[data-accordion]";
+
+export function initAccordion() {
+  const items = Array.prototype.slice.call(document.querySelectorAll(ROOT + " details"));
   if (!items.length) return;
 
   items.forEach(function (item) {
@@ -10,4 +12,4 @@
       });
     });
   });
-})();
+}

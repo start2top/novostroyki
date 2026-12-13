@@ -1,16 +1,25 @@
-(function () {
-  var quiz = document.querySelector("[data-quiz]");
+import { COPY } from "./copy.js";
+
+const QUIZ = "[data-quiz]";
+const STEP = "[data-quiz-step]";
+const PROGRESS = "[data-quiz-progress]";
+const BACK = "[data-quiz-back]";
+const NEXT = "[data-quiz-next]";
+const SUBMIT = "[data-quiz-submit]";
+
+export function initQuiz() {
+  const quiz = document.querySelector(QUIZ);
   if (!quiz) return;
 
-  var steps = Array.prototype.slice.call(quiz.querySelectorAll("[data-quiz-step]"));
-  var progress = quiz.querySelector("[data-quiz-progress]");
-  var back = quiz.querySelector("[data-quiz-back]");
-  var next = quiz.querySelector("[data-quiz-next]");
-  var submit = quiz.querySelector("[data-quiz-submit]");
-  var current = 1;
+  const steps = Array.prototype.slice.call(quiz.querySelectorAll(STEP));
+  const progress = quiz.querySelector(PROGRESS);
+  const back = quiz.querySelector(BACK);
+  const next = quiz.querySelector(NEXT);
+  const submit = quiz.querySelector(SUBMIT);
+  let current = 1;
 
   function clearStepError(step) {
-    var error = step.querySelector(".field__error");
+    const error = step.querySelector(".field__error");
     if (!error) return;
     error.hidden = true;
     error.textContent = "";
@@ -30,18 +39,18 @@
   }
 
   function stepIsValid(step) {
-    var radios = step.querySelectorAll("input[type='radio']");
+    const radios = step.querySelectorAll("input[type='radio']");
     if (!radios.length) return true;
-    var name = radios[0].name;
-    var checked = step.querySelector("input[name='" + name + "']:checked");
-    var error = step.querySelector(".field__error");
+    const name = radios[0].name;
+    const checked = step.querySelector("input[name='" + name + "']:checked");
+    const error = step.querySelector(".field__error");
     if (checked) {
       clearStepError(step);
       return true;
     }
     if (error) {
       error.hidden = false;
-      error.textContent = "Выберите вариант";
+      error.textContent = COPY.quizError;
     }
     step.setAttribute("aria-invalid", "true");
     return false;
@@ -49,7 +58,7 @@
 
   if (next) {
     next.addEventListener("click", function () {
-      var step = steps[current - 1];
+      const step = steps[current - 1];
       if (!stepIsValid(step)) return;
       if (current < steps.length) showStep(current + 1);
     });
@@ -67,4 +76,4 @@
   });
 
   showStep(1);
-})();
+}

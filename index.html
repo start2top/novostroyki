@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Перед публикацией замените https://example.com/ на адрес сайта -->
   <title>Новостройки Оренбурга: подбор квартиры в ЖК | Новый Оренбург</title>
   <meta name="description" content="Подбор квартиры в новостройке Оренбурга. Примеры ЖК: «Дубки», «Птицы», «Новое Оренбуржье», «Европа-Азия». Цены от 3,3 млн ₽. Сравните и оставьте заявку.">
   <meta name="robots" content="index, follow">
@@ -14,6 +13,12 @@
   <meta property="og:title" content="Новостройки Оренбурга: подбор квартиры в ЖК">
   <meta property="og:description" content="Подбор квартиры в новостройке Оренбурга. Примеры ЖК: «Дубки», «Птицы», «Новое Оренбуржье», «Европа-Азия». Цены от 3,3 млн ₽.">
   <meta property="og:url" content="https://example.com/">
+  <meta property="og:image" content="https://example.com/assets/images/hero.png">
+  <meta property="og:image:alt" content="Визуализация жилого комплекса в Оренбурге">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Новостройки Оренбурга: подбор квартиры в ЖК">
+  <meta name="twitter:description" content="Подбор квартиры в новостройке Оренбурга. Примеры ЖК: «Дубки», «Птицы», «Новое Оренбуржье», «Европа-Азия». Цены от 3,3 млн ₽.">
+  <meta name="twitter:image" content="https://example.com/assets/images/hero.png">
   <meta name="theme-color" content="#f3efe8">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,20 +29,22 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/sections/header.css">
+  <link rel="stylesheet" href="css/sections/nav.css">
   <link rel="stylesheet" href="css/sections/hero.css">
   <link rel="stylesheet" href="css/sections/picker.css">
   <link rel="stylesheet" href="css/sections/catalog.css">
+  <link rel="stylesheet" href="css/sections/complex.css">
   <link rel="stylesheet" href="css/sections/advantages.css">
   <link rel="stylesheet" href="css/sections/steps.css">
   <link rel="stylesheet" href="css/sections/quiz.css">
   <link rel="stylesheet" href="css/sections/offer.css">
-  <link rel="stylesheet" href="css/sections/locations.css">
   <link rel="stylesheet" href="css/sections/purchase.css">
   <link rel="stylesheet" href="css/sections/faq.css">
   <link rel="stylesheet" href="css/sections/forms.css">
   <link rel="stylesheet" href="css/sections/modal.css">
   <link rel="stylesheet" href="css/sections/footer.css">
-  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="css/motion.css">
+  <script src="js/boot.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -113,7 +120,7 @@
         "name": "Зачем оставлять заявку, если это не отдел продаж застройщика?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "К застройщику всё равно идти за бронью и договором. Заявка нужна, чтобы не обходить каждый ЖК отдельно: партнёр сверит квартиры под ваш запрос, в том числе в комплексах вроде «Дубков», «Птиц», «Нового Оренбуржья» и «Европы-Азии». Сайт ничего не продаёт и не бронирует."
+          "text": "Это не замена офиса застройщика. Заявка нужна, чтобы не собирать объекты вручную: по вашему запросу сверят, что подходит. Бронь и договор — только у застройщика. Здесь ничего не продают и не бронируют."
         }
       },
       {
@@ -121,7 +128,7 @@
         "name": "Цены на сайте не те, что назовут в офисе. Зачем тогда смотреть?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "На карточках — диапазон из материалов, от 3,3 млн ₽. Это ориентир, не прайс офиса: сумма может измениться. Если цифра близка к бюджету, оставьте телефон: партнёр уточнит, сколько квартира стоит сейчас."
+          "text": "Смотрите порядок суммы, не ценник в кассе. От 3,3 млн ₽ — ориентир, он может измениться. Если порядок ваш, оставьте телефон: назовут, сколько стоит сейчас."
         }
       },
       {
@@ -129,7 +136,7 @@
         "name": "Пока только смотрю. Не хочу оставлять телефон.",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Каталог можно читать без заявки. Телефон нужен только если хотите, чтобы вам подобрали актуальные квартиры, а не сами звонили в каждый ЖК. Согласие на обработку данных не отмечено заранее, заявку без него не отправим."
+          "text": "Страницу можно листать без заявки. Контакт нужен, только если хотите, чтобы наличие проверили за вас. Галочка согласия пустая: без неё заявка не уйдёт."
         }
       },
       {
@@ -137,7 +144,7 @@
         "name": "Ещё не решил бюджет, район и сколько комнат.",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Так и пишите: «пока не решил» — этого достаточно, чтобы начать разговор. Комнатность в материалах не указана, её передадим как пожелание. Партнёр не требует готового решения: сначала варианты, потом вы выбираете, ехать ли в офис застройщика."
+          "text": "Напишите «пока не решил» — этого хватит для первого звонка. Комнаты, если укажете, запишем как пожелание. Ехать в офис после этого не обязаны."
         }
       },
       {
@@ -145,7 +152,7 @@
         "name": "Без ипотеки или материнского капитала не потяну.",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "В материалах по ЖК «Дубки» и ЖК «Новое Оренбуржье» указаны семейная ипотека и материнский капитал. Ставки и банки здесь не публикуем — без актуальной ставки платёж был бы выдуманным. По «Птицам» и «Европе-Азии» способ покупки не указан. Партнёр проверит, какие программы доступны сейчас."
+          "text": "Семейная ипотека и маткапитал названы в описаниях «Дубков» и «Нового Оренбуржья». По «Птицам» и «Европе-Азии» способ оплаты не указан. Ставок и расчёта платежа на сайте нет."
         }
       },
       {
@@ -153,7 +160,7 @@
         "name": "Не хочу, чтобы сразу начали продавать и давить.",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "После заявки партнёр связывается по вашему запросу и предлагает квартиры из каталога. На сайте нельзя забронировать объект и нельзя подписать договор. Если варианты не подойдут, вы ничем не обязаны."
+          "text": "Вам перезвонят по запросу. Забронировать или подписать что-то на этой странице нельзя. Не подошло — можно просто не продолжать."
         }
       }
     ]
@@ -162,10 +169,11 @@
 </head>
 <body>
   <a class="skip-link" href="#content">К содержанию</a>
+  <div class="stuck-sentinel" data-stuck-sentinel aria-hidden="true"></div>
   <header class="header" id="top">
     <div class="container header__inner">
       <a class="logo" href="index.html">
-        <img src="assets/logo.svg" width="36" height="36" alt="">
+        <img class="logo__mark" src="assets/logo.svg" width="36" height="36" alt="">
         <span>Новый Оренбург</span>
       </a>
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
@@ -179,12 +187,11 @@
           <li><a href="#kak">Как это работает</a></li>
           <li><a href="#voprosy">Вопросы</a></li>
         </ul>
-        <a class="btn btn--primary nav__cta" href="#podbor" data-open-lead data-source="header">Подобрать квартиру</a>
+        <button class="btn btn--primary nav__cta" type="button" data-open-lead data-source="header">Подобрать квартиру</button>
       </nav>
       <div class="header__tools">
-        <!-- Телефон подставляется из js/config.js -->
-        <a class="header__phone" data-phone-slot href="#" hidden>Телефон</a>
-        <a class="btn btn--primary header__cta" href="#podbor" data-open-lead data-source="header">Подобрать квартиру</a>
+        <a class="header__phone" data-phone-slot href="tel:" hidden>Телефон</a>
+        <button class="btn btn--primary header__cta" type="button" data-open-lead data-source="header">Подобрать квартиру</button>
       </div>
     </div>
   </header>
@@ -192,34 +199,36 @@
   <main id="content">
     <section class="hero">
       <div class="container hero__grid">
-        <div>
-          <p class="kicker">Новостройки Оренбурга</p>
+        <div class="hero__copy">
+          <p class="kicker">Жильё в Оренбурге</p>
           <h1>Подберём квартиру в новостройке Оренбурга</h1>
-          <p class="hero__lead">Сравните примеры жилых комплексов — «Дубки», «Птицы», «Новое Оренбуржье» и «Европа-Азия». Оставьте заявку — партнёр предложит квартиры под ваш бюджет. Подбор бесплатный.</p>
+          <p class="hero__benefit">Сравним предложения застройщиков в одном месте</p>
           <div class="hero__actions">
-            <a class="btn btn--primary" href="#podbor" data-open-lead data-source="header">Подобрать квартиру</a>
-            <a class="btn btn--secondary" href="#novostroyki">Смотреть новостройки</a>
+            <button class="btn btn--primary hero__cta" type="button" data-open-lead data-source="header">Подобрать квартиру</button>
+            <p class="hero__note">Бесплатно · Без обязательств</p>
+            <a class="btn btn--ghost" href="#novostroyki">Смотреть новостройки</a>
           </div>
-          <ul class="hero__facts">
-            <li>Примеры ЖК Оренбурга</li>
-            <li>Цены от 3,3 млн ₽</li>
-            <li>Заявку получает партнёр, не отдел продаж сайта</li>
-          </ul>
+          <p class="hero__lead">Примеры ЖК: «Дубки», «Птицы», «Новое Оренбуржье», «Европа-Азия». Напишите, что ищете —  мы для вас подберём полходящий объект.</p>
         </div>
         <figure class="hero__figure">
           <div class="hero__photo">
             <img src="assets/images/hero.png" alt="Визуализация жилого комплекса в Оренбурге: дома над торговой галереей">
+            <svg class="hero__corner hero__corner--tl" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 2H2v20"></path></svg>
+            <svg class="hero__corner hero__corner--tr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 2H2v20"></path></svg>
+            <svg class="hero__corner hero__corner--br" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 2H2v20"></path></svg>
+            <svg class="hero__corner hero__corner--bl" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 2H2v20"></path></svg>
           </div>
         </figure>
       </div>
     </section>
 
-    <section class="section picker" id="podbor">
+    <div class="band">
+    <section class="section picker section--lead" id="podbor">
       <div class="container">
         <header class="section__head">
           <p class="kicker">Подбор</p>
-          <h2>Подбор новостройки в Оренбурге по бюджету</h2>
-          <p class="section__lead">Выберите сумму и район — на странице останутся подходящие примеры. Число комнат запишем в заявку: планировок по комнатности в материалах нет.</p>
+          <h2>Отметьте сумму и район</h2>
+          <p class="section__lead">Список на странице сузится. Сколько комнат нужно — запишем отдельно: на карточках этого нет.</p>
         </header>
         <div class="picker__panel">
           <form class="picker__form" data-picker>
@@ -260,40 +269,18 @@
       </div>
     </section>
 
-    <section class="section section--tight" id="novostroyki">
+    <section class="section section--follow" id="novostroyki">
       <div class="container">
         <header class="section__head">
           <p class="kicker">Примеры</p>
           <h2>Новостройки в Оренбурге</h2>
-          <p class="section__lead">Например, ЖК «Дубки», «Птицы», «Новое Оренбуржье» и «Европа-Азия». Цена «от» — нижняя граница из материалов, не онлайн-прайс. Актуальную стоимость подтвердит партнёр.</p>
+          <p class="section__lead">Среди примеров — «Дубки», «Птицы», «Новое Оренбуржье» и «Европа-Азия». Цифра «от» — нижняя граница из переданных данных, не прайс продаж.</p>
         </header>
-
-        <div class="filters">
-          <div class="filters__group" role="group" aria-label="Фильтр по бюджету">
-            <p class="filters__label">Бюджет</p>
-            <div class="filters__options">
-              <button class="chip" type="button" data-budget="any" aria-pressed="true">Все</button>
-              <button class="chip" type="button" data-budget="to5" aria-pressed="false">До 5 млн</button>
-              <button class="chip" type="button" data-budget="mid" aria-pressed="false">5–8 млн</button>
-              <button class="chip" type="button" data-budget="from8" aria-pressed="false">От 8 млн</button>
-            </div>
-          </div>
-          <div class="filters__group" role="group" aria-label="Фильтр по локации">
-            <p class="filters__label">Локация</p>
-            <div class="filters__options">
-              <button class="chip" type="button" data-location="any" aria-pressed="true">Все</button>
-              <button class="chip" type="button" data-location="naberezhnaya" aria-pressed="false">К набережной Урала</button>
-              <button class="chip" type="button" data-location="lipovaya" aria-pressed="false">ул. Липовая</button>
-              <button class="chip" type="button" data-location="leninsky" aria-pressed="false">Ленинский район</button>
-              <button class="chip" type="button" data-location="gagarina" aria-pressed="false">пр. Гагарина</button>
-            </div>
-          </div>
-        </div>
 
         <p class="catalog__count" data-count aria-live="polite">Показаны примеры</p>
         <div class="catalog__result" data-picker-result hidden>
           <p data-picker-result-text></p>
-          <a class="btn btn--primary" href="#zayavka" data-open-lead data-source="picker">Получить варианты</a>
+          <button class="btn btn--primary" type="button" data-open-lead data-source="picker">Получить варианты</button>
         </div>
         <div class="catalog__empty" data-empty hidden>
           <p>Среди примеров нет жилого комплекса с таким бюджетом и локацией.</p>
@@ -301,7 +288,7 @@
         </div>
 
         <div class="catalog__grid" data-catalog>
-          <article class="complex complex--dubki" id="dubki" data-price-min="3300000" data-price-max="8700000" data-location="naberezhnaya">
+          <article class="complex complex--dubki lift" id="dubki" data-price-min="3300000" data-price-max="8700000" data-location="naberezhnaya">
             <div class="complex__media">
               <img src="assets/images/dubki.png" alt="ЖК «Дубки» в Оренбурге: фасад многоэтажного дома">
             </div>
@@ -309,26 +296,26 @@
               <p class="complex__place">К набережной Урала, Оренбург</p>
               <h3>ЖК «Дубки»</h3>
               <p class="complex__price">от 3,3 млн ₽</p>
-              <p class="complex__range">По материалам: 3,3–8,7 млн ₽</p>
+              <p class="complex__range">3,3–8,7 млн ₽</p>
               <ul class="complex__facts">
                 <li>Предчистовая отделка</li>
                 <li>Европланировки</li>
               </ul>
               <div class="complex__actions">
-                <a class="btn btn--primary" href="#zayavka" data-open-lead data-source="complex" data-complex="ЖК «Дубки»">Узнать цену</a>
+                <button class="btn btn--primary" type="button" data-open-lead data-source="complex" data-complex="ЖК «Дубки»">Узнать цену</button>
                 <details class="complex__details">
                   <summary class="complex__summary">Подробнее</summary>
                   <div class="complex__shot">
                     <img src="assets/images/dubki1.png" alt="ЖК «Дубки» в Оренбурге: вид на дом со стороны двора">
                   </div>
                   <dl class="complex__spec">
-                    <div><dt>Цена</dt><dd>3,3–8,7 млн ₽ по материалам</dd></div>
+                    <div><dt>Цена</dt><dd>3,3–8,7 млн ₽</dd></div>
                     <div><dt>Локация</dt><dd>Около 5 минут до центра и пешеходной набережной Урала</dd></div>
                     <div><dt>Состав</dt><dd>30 жилых домов разной этажности</dd></div>
                     <div><dt>Планировки</dt><dd>Евроформат: гостиная-кухня и отдельные спальни</dd></div>
                     <div><dt>Отделка</dt><dd>Предчистовая: потолки, штукатурка стен, стяжка пола, остекление, металлическая входная дверь</dd></div>
                     <div><dt>Рядом</dt><dd>Детский сад № 73, лицей № 2, торговые центры</dd></div>
-                    <div><dt>Покупка</dt><dd>Семейная ипотека и материнский капитал указаны в материалах. Ставки на сайте не публикуем.</dd></div>
+                    <div><dt>Покупка</dt><dd>В описании объекта — семейная ипотека и маткапитал.</dd></div>
                     <div><dt>Срок сдачи</dt><dd>Не указан</dd></div>
                   </dl>
                 </details>
@@ -336,7 +323,7 @@
             </div>
           </article>
 
-          <article class="complex complex--pticy" id="pticy" data-price-min="5100000" data-price-max="9800000" data-location="lipovaya">
+          <article class="complex complex--pticy lift" id="pticy" data-price-min="5100000" data-price-max="9800000" data-location="lipovaya">
             <div class="complex__media">
               <img src="assets/images/ptitsa.png" alt="ЖК «Птицы» в Оренбурге: визуализация двух секций">
             </div>
@@ -344,17 +331,17 @@
               <p class="complex__place">ул. Липовая, Оренбург</p>
               <h3>ЖК «Птицы»</h3>
               <p class="complex__price">от 5,1 млн ₽</p>
-              <p class="complex__range">По материалам: 5,1–9,8 млн ₽</p>
+              <p class="complex__range">5,1–9,8 млн ₽</p>
               <ul class="complex__facts">
                 <li>Две секции по 17 этажей</li>
                 <li>Подземный паркинг на 100 мест</li>
               </ul>
               <div class="complex__actions">
-                <a class="btn btn--primary" href="#zayavka" data-open-lead data-source="complex" data-complex="ЖК «Птицы»">Узнать цену</a>
+                <button class="btn btn--primary" type="button" data-open-lead data-source="complex" data-complex="ЖК «Птицы»">Узнать цену</button>
                 <details class="complex__details">
                   <summary class="complex__summary">Подробнее</summary>
                   <dl class="complex__spec">
-                    <div><dt>Цена</dt><dd>5,1–9,8 млн ₽ по материалам</dd></div>
+                    <div><dt>Цена</dt><dd>5,1–9,8 млн ₽</dd></div>
                     <div><dt>Адрес</dt><dd>ул. Липовая, между ул. Салмышской и Северным проездом</dd></div>
                     <div><dt>Дома</dt><dd>Две 17-этажные секции. Подъезд — со стороны ул. Салмышской и ул. Автомобилистов</dd></div>
                     <div><dt>Паркинг</dt><dd>Подземный, 100 машиномест</dd></div>
@@ -369,7 +356,7 @@
             </div>
           </article>
 
-          <article class="complex complex--novoe" id="novoe-orenburzhe" data-price-min="3400000" data-price-max="7900000" data-location="leninsky">
+          <article class="complex complex--novoe lift" id="novoe-orenburzhe" data-price-min="3400000" data-price-max="7900000" data-location="leninsky">
             <div class="complex__media">
               <img src="assets/images/novoe1.png" alt="ЖК «Новое Оренбуржье» в Оренбурге: корпуса днём">
             </div>
@@ -377,35 +364,35 @@
               <p class="complex__place">Ленинский район, Оренбург</p>
               <h3>ЖК «Новое Оренбуржье»</h3>
               <p class="complex__price">от 3,4 млн ₽</p>
-              <p class="complex__range">По материалам: 3,4–7,9 млн ₽</p>
+              <p class="complex__range">3,4–7,9 млн ₽</p>
               <ul class="complex__facts">
                 <li>Сдача: 4 квартал 2027</li>
                 <li>Закрытые дворы</li>
                 <li>Предчистовая отделка</li>
               </ul>
               <div class="complex__actions">
-                <a class="btn btn--primary" href="#zayavka" data-open-lead data-source="complex" data-complex="ЖК «Новое Оренбуржье»">Узнать цену</a>
+                <button class="btn btn--primary" type="button" data-open-lead data-source="complex" data-complex="ЖК «Новое Оренбуржье»">Узнать цену</button>
                 <details class="complex__details">
                   <summary class="complex__summary">Подробнее</summary>
                   <div class="complex__shot">
                     <img src="assets/images/novoe.png" alt="ЖК «Новое Оренбуржье» в Оренбурге вечером">
                   </div>
                   <dl class="complex__spec">
-                    <div><dt>Цена</dt><dd>3,4–7,9 млн ₽ по материалам</dd></div>
+                    <div><dt>Цена</dt><dd>3,4–7,9 млн ₽</dd></div>
                     <div><dt>Район</dt><dd>Ленинский. Ориентир — пересечение ул. Мира и ул. Г. Донковцева</dd></div>
                     <div><dt>Срок сдачи</dt><dd>4 квартал 2027 года</dd></div>
                     <div><dt>Планировки и отделка</dt><dd>Евроформат, предчистовая отделка</dd></div>
                     <div><dt>Территория</dt><dd>Закрытые дворы без машин, детские и спортивные площадки, парковка</dd></div>
                     <div><dt>Рядом</dt><dd>Детские сады и школа. Улицы Чкалова, Гагарина, Мира, Ст. Разина, Туркестанская</dd></div>
                     <div><dt>Дорога</dt><dd>Рядом дорога-дублёр между ул. Ст. Разина и Загородным шоссе</dd></div>
-                    <div><dt>Покупка</dt><dd>Семейная ипотека и материнский капитал указаны в материалах. Ставки на сайте не публикуем.</dd></div>
+                    <div><dt>Покупка</dt><dd>Семейная ипотека и маткапитал упомянуты в описании.</dd></div>
                   </dl>
                 </details>
               </div>
             </div>
           </article>
 
-          <article class="complex complex--evropa" id="evropa-aziya" data-price-min="8500000" data-price-max="12000000" data-location="gagarina">
+          <article class="complex complex--evropa lift" id="evropa-aziya" data-price-min="8500000" data-price-max="12000000" data-location="gagarina">
             <div class="complex__media">
               <img src="assets/images/evropa-asia2.png" alt="ЖК «Европа-Азия» в Оренбурге: визуализация квартала">
             </div>
@@ -413,21 +400,21 @@
               <p class="complex__place">пр. Гагарина, Оренбург</p>
               <h3>ЖК «Европа-Азия»</h3>
               <p class="complex__price">от 8,5 млн ₽</p>
-              <p class="complex__range">По материалам: 8,5–12 млн ₽</p>
+              <p class="complex__range">8,5–12 млн ₽</p>
               <ul class="complex__facts">
                 <li>Застройщик «РЕЗУЛЬТАТ»</li>
                 <li>Двор на стилобате</li>
                 <li>Подземный паркинг</li>
               </ul>
               <div class="complex__actions">
-                <a class="btn btn--primary" href="#zayavka" data-open-lead data-source="complex" data-complex="ЖК «Европа-Азия»">Узнать цену</a>
+                <button class="btn btn--primary" type="button" data-open-lead data-source="complex" data-complex="ЖК «Европа-Азия»">Узнать цену</button>
                 <details class="complex__details">
                   <summary class="complex__summary">Подробнее</summary>
                   <div class="complex__shot">
                     <img src="assets/images/evropa-asia.png" alt="ЖК «Европа-Азия» в Оренбурге: визуализация домов над галереей">
                   </div>
                   <dl class="complex__spec">
-                    <div><dt>Цена</dt><dd>8,5–12 млн ₽ по материалам</dd></div>
+                    <div><dt>Цена</dt><dd>8,5–12 млн ₽</dd></div>
                     <div><dt>Адрес</dt><dd>Проспект Гагарина</dd></div>
                     <div><dt>Застройщик</dt><dd>ООО Специализированный застройщик «РЕЗУЛЬТАТ»</dd></div>
                     <div><dt>Двор</dt><dd>На стилобате: детские и спортивные площадки, аллеи</dd></div>
@@ -442,78 +429,97 @@
         </div>
       </div>
     </section>
+    </div>
 
-    <section class="section reveal" id="preimuschestva">
+    <div class="band band--plain">
+    <section class="section reveal section--lead" id="preimuschestva">
       <div class="container">
         <header class="section__head">
           <p class="kicker">Зачем этот сайт</p>
-          <h2>Подбор квартиры без обхода всех отделов продаж</h2>
+          <h2>Можно не обходить отделы продаж по одному</h2>
         </header>
         <div class="grid-4">
           <article class="advantage">
             <span>01</span>
-            <h3>ЖК на одной странице</h3>
-            <p>Цены и локации собраны вместе — например «Дубки», «Птицы», «Новое Оренбуржье» и «Европа-Азия». Не нужно открывать каждый объект отдельно.</p>
+            <h3>Сравнение в одном окне</h3>
+            <p>Район и цена рядом. Не нужно собирать объекты по разным вкладкам.</p>
           </article>
           <article class="advantage">
             <span>02</span>
-            <h3>Фильтр по бюджету и району</h3>
-            <p>Каталог оставляет комплексы, чей диапазон цен пересекается с вашей суммой. Комнаты передаём партнёру как пожелание.</p>
+            <h3>Отсев по сумме</h3>
+            <p>Остаются ЖК, чей диапазон пересекается с бюджетом.</p>
           </article>
           <article class="advantage">
             <span>03</span>
-            <h3>Одна заявка вместо обхода ЖК</h3>
-            <p>Не нужно писать в каждый жилой комплекс отдельно. Партнёр смотрит объекты под ваш запрос.</p>
+            <h3>Один запрос</h3>
+            <p>Не рассылайте письма в каждый отдел продаж.</p>
           </article>
           <article class="advantage">
             <span>04</span>
-            <h3>Актуальная цена после заявки</h3>
-            <p>Цифры на карточках — из материалов. Партнёр уточнит, какие квартиры есть сейчас и сколько они стоят.</p>
+            <h3>Цифру назовут в разговоре</h3>
+            <p>На карточке — ориентир. Живую цену скажут после заявки.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section reveal" id="kak">
+    <section class="section reveal section--follow" id="kak">
       <div class="container">
         <header class="section__head">
           <p class="kicker">Как это работает</p>
-          <h2>Как подобрать квартиру в новостройке</h2>
+          <h2>Что происходит после заявки</h2>
         </header>
         <ol class="steps">
           <li class="step">
-            <span>1</span>
-            <h3>Оставляете запрос</h3>
-            <p>Бюджет, число комнат, локация и способ покупки — в фильтре выше или в короткой форме с вопросами.</p>
+            <span class="step__index">
+              <svg class="step__ring" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <circle cx="24" cy="24" r="22"></circle>
+              </svg>
+              1
+            </span>
+            <h3>Пишете, что нужно</h3>
+            <p>Сумма, комнаты, район, как платить.</p>
           </li>
           <li class="step">
-            <span>2</span>
-            <h3>Партнёр подбирает квартиры</h3>
-            <p>Сверяет комплексы из каталога и уточняет, какие квартиры попадают в ваш запрос.</p>
+            <span class="step__index">
+              <svg class="step__ring" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <circle cx="24" cy="24" r="22"></circle>
+              </svg>
+              2
+            </span>
+            <h3>Сверяют, что есть</h3>
+            <p>Смотрят объекты из подборки и что продаётся сейчас.</p>
           </li>
           <li class="step">
-            <span>3</span>
-            <h3>Вы решаете, что смотреть</h3>
-            <p>Получаете варианты и выбираете объект. Бронь и договор — напрямую с застройщиком.</p>
+            <span class="step__index">
+              <svg class="step__ring" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <circle cx="24" cy="24" r="22"></circle>
+              </svg>
+              3
+            </span>
+            <h3>Решаете, куда ехать</h3>
+            <p>Смотреть и подписывать — уже у застройщика.</p>
           </li>
         </ol>
       </div>
     </section>
+    </div>
 
-    <section class="section" id="kviz">
+    <div class="band">
+    <section class="section section--lead" id="kviz">
       <div class="container">
         <header class="section__head">
           <p class="kicker">Параметры</p>
-          <h2>Подберите квартиру за несколько вопросов</h2>
-          <p class="section__lead">Бюджет, комнаты, район и способ покупки. Ответы уйдут партнёру вместе с контактами.</p>
+          <h2>Коротко о запросе</h2>
+          <p class="section__lead">Четыре ответа, затем имя и телефон. Детали уточнят при звонке.</p>
         </header>
-        <form class="quiz quiz__panel" data-quiz data-lead-form method="post" action="index.html" novalidate>
+        <form class="form form-card quiz" data-quiz data-lead-form data-purpose="quiz" method="post" action="index.html" novalidate>
           <p class="quiz__progress" data-quiz-progress aria-live="polite">Шаг 1 из 5</p>
           <div class="quiz__bar" aria-hidden="true"><span class="quiz__fill"></span></div>
           <input type="hidden" name="source" value="quiz">
 
           <fieldset class="quiz__step is-active" data-quiz-step>
-            <legend>Какой бюджет на квартиру в новостройке?</legend>
+            <legend>На какую сумму рассчитываете?</legend>
             <div class="quiz__options">
               <label class="chip"><input type="radio" name="budget" value="До 5 млн ₽"> До 5 млн ₽</label>
               <label class="chip"><input type="radio" name="budget" value="5–8 млн ₽"> 5–8 млн ₽</label>
@@ -532,7 +538,7 @@
               <label class="chip"><input type="radio" name="rooms" value="3 и больше"> 3 и больше</label>
               <label class="chip"><input type="radio" name="rooms" value="Не важно"> Не важно</label>
             </div>
-            <p class="quiz__note">Планировок по комнатности в каталоге нет — это пожелание для партнёра.</p>
+            <p class="quiz__note">Комнатность на карточках не размечена — укажем в заявке.</p>
             <p class="field__error" role="alert" hidden></p>
           </fieldset>
 
@@ -556,144 +562,108 @@
               <label class="chip"><input type="radio" name="purchase" value="Материнский капитал"> Маткапитал</label>
               <label class="chip"><input type="radio" name="purchase" value="Пока не решил"> Пока не решил</label>
             </div>
-            <p class="quiz__note">Это ваш план покупки, не оферта банка. Ставки на сайте не публикуем.</p>
+            <p class="quiz__note">Это не предложение банка.</p>
             <p class="field__error" role="alert" hidden></p>
           </fieldset>
 
           <div class="quiz__step" data-quiz-step>
-            <h3>Куда прислать варианты квартир?</h3>
-            <div class="field">
-              <label for="quiz-name">Имя</label>
-              <input id="quiz-name" name="name" type="text" autocomplete="name" required>
-              <p class="field__error" id="quiz-name-error" role="alert" hidden></p>
-            </div>
-            <div class="field">
-              <label for="quiz-phone">Телефон</label>
-              <input id="quiz-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required>
-              <p class="field__error" id="quiz-phone-error" role="alert" hidden></p>
+            <h3>Куда написать или позвонить?</h3>
+            <p class="form__outcome">После отправки перезвонят с ЖК, которые пересекаются с суммой и районом. Бронь и договор — только у застройщика.</p>
+            <div class="form__fields">
+              <div class="field">
+                <label for="quiz-name">Имя</label>
+                <input id="quiz-name" name="name" type="text" autocomplete="name" required>
+                <p class="field__error" id="quiz-name-error" role="alert" hidden></p>
+              </div>
+              <div class="field">
+                <label for="quiz-phone">Телефон</label>
+                <input id="quiz-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required>
+                <p class="field__error" id="quiz-phone-error" role="alert" hidden></p>
+              </div>
             </div>
             <div class="field">
               <div class="check">
                 <input id="quiz-consent" name="consent" type="checkbox" required>
-                <span><label for="quiz-consent">Даю согласие на обработку персональных данных и принимаю </label><a href="privacy.html" target="_blank" rel="noopener noreferrer">политику обработки персональных данных</a>.</span>
+                <span><label for="quiz-consent">Согласен на обработку данных.</label> <a href="privacy.html" target="_blank" rel="noopener noreferrer">Политика</a></span>
               </div>
               <p class="field__error" id="quiz-consent-error" role="alert" hidden></p>
             </div>
           </div>
 
-          <div class="quiz__nav">
+          <div class="form__actions quiz__nav">
             <button class="btn btn--secondary" type="button" data-quiz-back hidden>Назад</button>
             <button class="btn btn--primary" type="button" data-quiz-next>Далее</button>
             <button class="btn btn--primary" type="submit" data-quiz-submit hidden>Получить варианты</button>
           </div>
           <p class="form__status" data-status role="status"></p>
+          <p class="form__hint">Бесплатно · Без обязательств</p>
           <noscript><p class="fine">Без JavaScript форма не отправит заявку. Пока приём не подключён, данные с этой страницы никуда не уходят.</p></noscript>
         </form>
       </div>
     </section>
 
-    <section class="section" id="podborka">
+    <section class="section section--follow" id="podborka">
       <div class="container offer__grid">
         <div>
           <p class="kicker">Подборка</p>
-          <h2>Получите подборку квартир в новостройках Оренбурга</h2>
-          <p class="section__lead">Укажите бюджет — партнёр свяжется и предложит квартиры из каталога. Это звонок или сообщение, не PDF.</p>
+          <h2>Нужна подборка без опроса</h2>
+          <p class="section__lead">Если шаги выше не хотите проходить — имя и телефон. Бюджет уточнят при звонке.</p>
           <ul class="offer__list">
-            <li>Какие комплексы подходят под сумму</li>
-            <li>Цену из материалов с пометкой, что её нужно подтвердить</li>
-            <li>Локацию и срок сдачи, если он известен</li>
-            <li>Звонок или сообщение партнёра</li>
+            <li>Какие ЖК попадают в ваш порядок суммы</li>
+            <li>Ориентир цены, который нужно подтвердить</li>
+            <li>Район и срок сдачи, если он известен</li>
           </ul>
         </div>
-        <div class="offer__card">
-          <form class="form" data-lead-form method="post" action="index.html" novalidate>
+        <div class="form-card">
+          <form class="form" data-lead-form data-purpose="offer" method="post" action="index.html" novalidate>
             <input type="hidden" name="source" value="offer">
-            <input type="hidden" name="rooms" value="">
-            <input type="hidden" name="location" value="">
-            <input type="hidden" name="purchase" value="">
-            <input type="hidden" name="complex" value="">
-            <div class="field">
-              <label for="offer-name">Имя</label>
-              <input id="offer-name" name="name" type="text" autocomplete="name" required>
-              <p class="field__error" id="offer-name-error" role="alert" hidden></p>
-            </div>
-            <div class="field">
-              <label for="offer-phone">Телефон</label>
-              <input id="offer-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required>
-              <p class="field__error" id="offer-phone-error" role="alert" hidden></p>
-            </div>
-            <div class="field">
-              <label for="offer-budget">Бюджет</label>
-              <select id="offer-budget" name="budget" required>
-                <option value="">Выберите бюджет</option>
-                <option>До 5 млн ₽</option>
-                <option>5–8 млн ₽</option>
-                <option>От 8 млн ₽</option>
-                <option>Пока не решил</option>
-              </select>
-              <p class="field__error" id="offer-budget-error" role="alert" hidden></p>
+            <p class="form__outcome">После отправки перезвонят или напишут: какие примеры попадают в сумму. PDF-файла нет, бронь на сайте не ставят.</p>
+            <div class="form__fields">
+              <div class="field">
+                <label for="offer-name">Имя</label>
+                <input id="offer-name" name="name" type="text" autocomplete="name" required>
+                <p class="field__error" id="offer-name-error" role="alert" hidden></p>
+              </div>
+              <div class="field">
+                <label for="offer-phone">Телефон</label>
+                <input id="offer-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required>
+                <p class="field__error" id="offer-phone-error" role="alert" hidden></p>
+              </div>
             </div>
             <div class="field">
               <div class="check">
                 <input id="offer-consent" name="consent" type="checkbox" required>
-                <span><label for="offer-consent">Даю согласие на обработку персональных данных и принимаю </label><a href="privacy.html" target="_blank" rel="noopener noreferrer">политику обработки персональных данных</a>.</span>
+                <span><label for="offer-consent">Согласен на обработку данных.</label> <a href="privacy.html" target="_blank" rel="noopener noreferrer">Политика</a></span>
               </div>
               <p class="field__error" id="offer-consent-error" role="alert" hidden></p>
             </div>
-            <button class="btn btn--primary" type="submit">Получить подборку</button>
+            <div class="form__actions">
+              <button class="btn btn--primary" type="submit">Получить подборку</button>
+            </div>
             <p class="form__status" data-status role="status"></p>
+            <p class="form__hint">Бесплатно · Без обязательств</p>
           </form>
         </div>
       </div>
     </section>
+    </div>
 
-    <section class="section reveal" id="lokacii">
-      <div class="container">
-        <header class="section__head">
-          <p class="kicker">Локации</p>
-          <h2>Районы новостроек Оренбурга</h2>
-          <p class="section__lead">Карты с координатами нет. Ниже — адреса и ориентиры из материалов по каждому жилому комплексу.</p>
-        </header>
-        <div class="grid-2">
-          <article class="location">
-            <h3>ЖК «Дубки» — набережная Урала</h3>
-            <p>Около 5 минут до центра и пешеходной набережной Урала. Рядом детский сад № 73 и лицей № 2.</p>
-            <p><a href="#dubki">К карточке комплекса</a></p>
-          </article>
-          <article class="location">
-            <h3>ЖК «Птицы» — ул. Липовая</h3>
-            <p>Между ул. Салмышской и Северным проездом. Рядом поликлиника № 2, ТЦ «Новый мир» и лесопарк «Берёзка».</p>
-            <p><a href="#pticy">К карточке комплекса</a></p>
-          </article>
-          <article class="location">
-            <h3>ЖК «Новое Оренбуржье» — Ленинский район</h3>
-            <p>Пересечение ул. Мира и ул. Г. Донковцева. Рядом улицы Чкалова, Гагарина и Ст. Разина.</p>
-            <p><a href="#novoe-orenburzhe">К карточке комплекса</a></p>
-          </article>
-          <article class="location">
-            <h3>ЖК «Европа-Азия» — пр. Гагарина</h3>
-            <p>Двор на стилобате, подземный паркинг. Застройщик — ООО СЗ «РЕЗУЛЬТАТ».</p>
-            <p><a href="#evropa-aziya">К карточке комплекса</a></p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section reveal" id="pokupka">
+    <div class="band band--plain">
+    <section class="section reveal section--lead" id="pokupka">
       <div class="container">
         <header class="section__head">
           <p class="kicker">Покупка</p>
           <h2>Ипотека и материнский капитал в новостройках Оренбурга</h2>
         </header>
         <div class="purchase__panel">
-          <p>В материалах по ЖК «Дубки» и ЖК «Новое Оренбуржье» указаны семейная ипотека и материнский капитал. По ЖК «Птицы» и ЖК «Европа-Азия» способ покупки не указан.</p>
-          <p>Ставки, банки и платёж на сайте не публикуем: без актуальной ставки цифра была бы выдуманной. Партнёр уточнит, какие программы доступны сейчас.</p>
-          <p><a href="#kviz">Указать способ покупки в заявке</a></p>
+          <p>Для «Дубков» и «Нового Оренбуржья» в описаниях названы семейная ипотека и маткапитал. Для «Птиц» и «Европы-Азии» способ оплаты не указан.</p>
+          <p>Банки, ставки и ежемесячный платёж здесь не считаем: без живой ставки цифра была бы выдумкой. Какие программы открыты сейчас — уточнят после заявки.</p>
+          <p><a href="#kviz">Указать, как планируете покупать</a></p>
         </div>
       </div>
     </section>
 
-    <section class="section reveal" id="voprosy">
+    <section class="section reveal section--follow" id="voprosy">
       <div class="container">
         <header class="section__head">
           <p class="kicker">Вопросы</p>
@@ -702,75 +672,68 @@
         <div class="faq" data-accordion>
           <details class="faq__item">
             <summary>Зачем оставлять заявку, если это не отдел продаж застройщика?</summary>
-            <p>К застройщику всё равно идти за бронью и договором. Заявка нужна, чтобы не обходить каждый ЖК отдельно: партнёр сверит квартиры под ваш запрос, в том числе в комплексах вроде «Дубков», «Птиц», «Нового Оренбуржья» и «Европы-Азии». Сайт ничего не продаёт и не бронирует.</p>
+            <p>Это не замена офиса застройщика. Заявка нужна, чтобы не собирать объекты вручную: по вашему запросу сверят, что подходит. Бронь и договор — только у застройщика. Здесь ничего не продают и не бронируют.</p>
           </details>
           <details class="faq__item">
             <summary>Цены на сайте не те, что назовут в офисе. Зачем тогда смотреть?</summary>
-            <p>На карточках — диапазон из материалов, от 3,3 млн ₽. Это ориентир, не прайс офиса: сумма может измениться. Если цифра близка к бюджету, оставьте телефон: партнёр уточнит, сколько квартира стоит сейчас.</p>
+            <p>Смотрите порядок суммы, не ценник в кассе. От 3,3 млн ₽ — ориентир, он может измениться. Если порядок ваш, оставьте телефон: назовут, сколько стоит сейчас.</p>
           </details>
           <details class="faq__item">
             <summary>Пока только смотрю. Не хочу оставлять телефон.</summary>
-            <p>Каталог можно читать без заявки. Телефон нужен только если хотите, чтобы вам подобрали актуальные квартиры, а не сами звонили в каждый ЖК. Согласие на обработку данных не отмечено заранее, заявку без него не отправим.</p>
+            <p>Страницу можно листать без заявки. Контакт нужен, только если хотите, чтобы наличие проверили за вас. Галочка согласия пустая: без неё заявка не уйдёт.</p>
           </details>
           <details class="faq__item">
             <summary>Ещё не решил бюджет, район и сколько комнат.</summary>
-            <p>Так и пишите: «пока не решил» — этого достаточно, чтобы начать разговор. Комнатность в материалах не указана, её передадим как пожелание. Партнёр не требует готового решения: сначала варианты, потом вы выбираете, ехать ли в офис застройщика.</p>
+            <p>Напишите «пока не решил» — этого хватит для первого звонка. Комнаты, если укажете, запишем как пожелание. Ехать в офис после этого не обязаны.</p>
           </details>
           <details class="faq__item">
             <summary>Без ипотеки или материнского капитала не потяну.</summary>
-            <p>В материалах по ЖК «Дубки» и ЖК «Новое Оренбуржье» указаны семейная ипотека и материнский капитал. Ставки и банки здесь не публикуем — без актуальной ставки платёж был бы выдуманным. По «Птицам» и «Европе-Азии» способ покупки не указан. Партнёр проверит, какие программы доступны сейчас.</p>
+            <p>Семейная ипотека и маткапитал названы в описаниях «Дубков» и «Нового Оренбуржья». По «Птицам» и «Европе-Азии» способ оплаты не указан. Ставок и расчёта платежа на сайте нет.</p>
           </details>
           <details class="faq__item">
             <summary>Не хочу, чтобы сразу начали продавать и давить.</summary>
-            <p>После заявки партнёр связывается по вашему запросу и предлагает квартиры из каталога. На сайте нельзя забронировать объект и нельзя подписать договор. Если варианты не подойдут, вы ничем не обязаны.</p>
+            <p>Вам перезвонят по запросу. Забронировать или подписать что-то на этой странице нельзя. Не подошло — можно просто не продолжать.</p>
           </details>
         </div>
       </div>
     </section>
+    </div>
 
     <section class="section final" id="zayavka">
       <div class="container final__grid">
         <div>
-          <p class="kicker">Заявка</p>
-          <h2>Оставьте заявку на подбор квартиры в Оренбурге</h2>
-          <p class="section__lead">Партнёр свяжется, уточнит запрос и предложит квартиры в комплексах из каталога. Если приём заявок ещё не подключён, форма напишет об этом и ничего не отправит.</p>
+          <p class="kicker">Звонок</p>
+          <h2>Готовы обсудить квартиры?</h2>
+          <p class="section__lead">Без опроса и без выбора ЖК. Если приём ещё не включён, форма честно это напишет.</p>
         </div>
-        <div class="final__card">
-          <form class="form" data-lead-form method="post" action="index.html" novalidate>
+        <div class="form-card">
+          <form class="form" data-lead-form data-purpose="final" method="post" action="index.html" novalidate>
             <input type="hidden" name="source" value="final">
-            <input type="hidden" name="budget" value="">
-            <input type="hidden" name="rooms" value="">
-            <input type="hidden" name="location" value="">
-            <input type="hidden" name="purchase" value="">
-            <div class="field">
-              <label for="final-name">Имя</label>
-              <input id="final-name" name="name" type="text" autocomplete="name" required>
-              <p class="field__error" id="final-name-error" role="alert" hidden></p>
-            </div>
-            <div class="field">
-              <label for="final-phone">Телефон</label>
-              <input id="final-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required>
-              <p class="field__error" id="final-phone-error" role="alert" hidden></p>
-            </div>
-            <div class="field">
-              <label for="final-complex">Интересующий комплекс</label>
-              <select id="final-complex" name="complex">
-                <option value="">Пока не выбрал</option>
-                <option>ЖК «Дубки»</option>
-                <option>ЖК «Птицы»</option>
-                <option>ЖК «Новое Оренбуржье»</option>
-                <option>ЖК «Европа-Азия»</option>
-              </select>
+            <p class="form__outcome">После отправки свяжутся по телефону, чтобы понять запрос и наличие. На сайте ничего не продают и не бронируют.</p>
+            <div class="form__fields">
+              <div class="field">
+                <label for="final-name">Имя</label>
+                <input id="final-name" name="name" type="text" autocomplete="name" required>
+                <p class="field__error" id="final-name-error" role="alert" hidden></p>
+              </div>
+              <div class="field">
+                <label for="final-phone">Телефон</label>
+                <input id="final-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required>
+                <p class="field__error" id="final-phone-error" role="alert" hidden></p>
+              </div>
             </div>
             <div class="field">
               <div class="check">
                 <input id="final-consent" name="consent" type="checkbox" required>
-                <span><label for="final-consent">Даю согласие на обработку персональных данных и принимаю </label><a href="privacy.html" target="_blank" rel="noopener noreferrer">политику обработки персональных данных</a>.</span>
+                <span><label for="final-consent">Согласен на обработку данных.</label> <a href="privacy.html" target="_blank" rel="noopener noreferrer">Политика</a></span>
               </div>
               <p class="field__error" id="final-consent-error" role="alert" hidden></p>
             </div>
-            <button class="btn btn--primary" type="submit">Отправить заявку</button>
+            <div class="form__actions">
+              <button class="btn btn--primary" type="submit">Жду звонка</button>
+            </div>
             <p class="form__status" data-status role="status"></p>
+            <p class="form__hint">Бесплатно · Без обязательств</p>
             <noscript><p class="fine">Без JavaScript заявка не отправится. Включите его в браузере. Телефон для звонка появится в подвале перед запуском.</p></noscript>
           </form>
         </div>
@@ -782,7 +745,7 @@
     <div class="container footer__grid">
       <div>
         <p class="footer__name">Новый Оренбург</p>
-        <p>Бесплатный подбор квартир в новостройках Оренбурга. Заявки передаём партнёрам, не в отдел продаж застройщика на этом сайте.</p>
+        <p>Подбираем новостройки в Оренбурге и передаём заявки партнёрам.</p>
       </div>
       <div>
         <ul class="footer__links">
@@ -790,12 +753,12 @@
           <li><a href="#novostroyki">Новостройки</a></li>
           <li><a href="#kviz">Параметры</a></li>
           <li><a href="#voprosy">Вопросы</a></li>
+          <li><a href="#zayavka">Заявка</a></li>
           <li><a href="privacy.html">Политика обработки персональных данных</a></li>
         </ul>
       </div>
       <div class="footer__contacts">
         <p>Контакты</p>
-        <!-- Номер и почта задаются в js/config.js -->
         <p data-phone-slot>Телефон будет указан перед запуском</p>
         <p data-email-slot>Почта будет указана перед запуском</p>
       </div>
@@ -806,62 +769,51 @@
   </footer>
 
   <div class="sticky-cta">
-    <a class="btn btn--primary" href="#podbor" data-open-lead data-source="sticky">Подобрать квартиру</a>
+    <button class="btn btn--primary" type="button" data-open-lead data-source="sticky">Подобрать квартиру</button>
   </div>
 
-  <dialog class="modal" data-lead-dialog aria-labelledby="lead-title" aria-describedby="lead-text">
+  <dialog class="modal" id="lead" data-lead-dialog aria-labelledby="lead-title" aria-describedby="lead-text">
     <div class="modal__panel">
       <div class="modal__head">
         <h2 id="lead-title" data-modal-title>Подобрать квартиру в Оренбурге</h2>
         <button class="modal__close" type="button" data-close-modal aria-label="Закрыть">×</button>
       </div>
-      <p class="modal__text" id="lead-text" data-modal-text>Оставьте имя и телефон. Партнёр свяжется и предложит квартиры в новостройках Оренбурга.</p>
-      <p class="modal__recap" data-modal-recap hidden></p>
-      <form class="form" data-lead-form method="post" action="index.html" novalidate>
+      <form class="form" data-lead-form data-purpose="header" method="post" action="index.html" novalidate>
+        <p class="form__outcome" id="lead-text" data-modal-text>После заявки мы свяжемся с вами и обсудим все подходящие варианты</p>
+        <p class="modal__recap" data-modal-recap hidden></p>
         <input type="hidden" name="source" value="header">
         <input type="hidden" name="budget" value="">
         <input type="hidden" name="rooms" value="">
         <input type="hidden" name="location" value="">
         <input type="hidden" name="purchase" value="">
-        <div class="field">
-          <label for="modal-name">Имя</label>
-          <input id="modal-name" name="name" type="text" autocomplete="name" required>
-          <p class="field__error" id="modal-name-error" role="alert" hidden></p>
-        </div>
-        <div class="field">
-          <label for="modal-phone">Телефон</label>
-          <input id="modal-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required>
-          <p class="field__error" id="modal-phone-error" role="alert" hidden></p>
-        </div>
-        <div class="field">
-          <label for="modal-complex">Жилой комплекс</label>
-          <select id="modal-complex" name="complex">
-            <option value="">Не выбран</option>
-            <option>ЖК «Дубки»</option>
-            <option>ЖК «Птицы»</option>
-            <option>ЖК «Новое Оренбуржье»</option>
-            <option>ЖК «Европа-Азия»</option>
-          </select>
+        <input type="hidden" name="complex" value="">
+        <div class="form__fields">
+          <div class="field">
+            <label for="modal-name">Имя</label>
+            <input id="modal-name" name="name" type="text" autocomplete="name" required>
+            <p class="field__error" id="modal-name-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="modal-phone">Телефон</label>
+            <input id="modal-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required>
+            <p class="field__error" id="modal-phone-error" role="alert" hidden></p>
+          </div>
         </div>
         <div class="field">
           <div class="check">
             <input id="modal-consent" name="consent" type="checkbox" required>
-            <span><label for="modal-consent">Даю согласие на обработку персональных данных и принимаю </label><a href="privacy.html" target="_blank" rel="noopener noreferrer">политику обработки персональных данных</a>.</span>
+            <span><label for="modal-consent">Согласен на обработку данных.</label> <a href="privacy.html" target="_blank" rel="noopener noreferrer">Политика</a></span>
           </div>
           <p class="field__error" id="modal-consent-error" role="alert" hidden></p>
         </div>
-        <button class="btn btn--primary" type="submit">Отправить заявку</button>
+        <div class="form__actions">
+          <button class="btn btn--primary" type="submit">Получить варианты</button>
+        </div>
         <p class="form__status" data-status role="status"></p>
       </form>
     </div>
   </dialog>
 
-  <script src="js/config.js"></script>
-  <script src="js/menu.js"></script>
-  <script src="js/filters.js"></script>
-  <script src="js/quiz.js"></script>
-  <script src="js/forms.js"></script>
-  <script src="js/accordion.js"></script>
-  <script src="js/main.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

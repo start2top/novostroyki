@@ -1,0 +1,90 @@
+.kicker {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.kicker::after {
+  content: "";
+  display: block;
+  width: 1.85rem;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(1);
+  transform-origin: left;
+  transition: transform var(--duration-slow) var(--ease-out);
+}
+
+.js .kicker::after {
+  transform: scaleX(0);
+}
+
+.js .hero .kicker::after {
+  animation: kicker-draw var(--duration-slow) var(--ease-out) 0.2s both;
+}
+
+.js .reveal.is-visible .kicker::after {
+  transform: scaleX(1);
+}
+
+.btn--primary::after {
+  content: "";
+  width: 0.85rem;
+  height: 0.85rem;
+  margin-left: 0.15rem;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='black' stroke-width='1.4' stroke-linecap='square' d='M2.5 8h11M9.5 4l4 4-4 4'/%3E%3C/svg%3E") center / contain no-repeat;
+  transition: transform var(--duration-mid) var(--ease-out);
+}
+
+@media (hover: hover) {
+  .btn--primary:hover::after {
+    transform: translateX(3px);
+  }
+}
+
+@keyframes stroke-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes kicker-draw {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .hero__corner path,
+  .js .step__ring circle,
+  .js .reveal.is-visible .step__ring circle {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    stroke-dashoffset: 0;
+  }
+
+  .kicker::after,
+  .nav a::after,
+  .advantage span::after,
+  .btn--primary::after,
+  .hero__photo img,
+  .complex__media img,
+  .logo__mark,
+  .faq__item summary::after {
+    transform: none;
+    transition: none;
+    animation: none;
+  }
+
+  .js .kicker::after,
+  .hero .kicker::after,
+  .kicker::after {
+    transform: scaleX(1);
+  }
+}
