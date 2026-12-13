@@ -11,7 +11,8 @@
 
 .faq__item summary {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
+  gap: var(--space-sm);
   min-height: 44px;
   padding: var(--space-md) var(--space-lg);
   color: var(--color-ink);
@@ -26,12 +27,13 @@
 
 .faq__item summary::after {
   content: "+";
+  flex: 0 0 auto;
   margin-left: auto;
-  padding-left: var(--space-md);
   color: var(--color-bronze);
   font-family: var(--font-serif);
   font-size: 1.4rem;
   font-weight: 500;
+  line-height: 1.2;
 }
 
 .faq__item[open] summary::after {

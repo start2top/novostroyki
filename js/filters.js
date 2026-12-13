@@ -31,25 +31,25 @@
     from8: [8000000, Infinity]
   };
 
-  function complexesWord(n) {
+  function examplesWord(n) {
     var n10 = n % 10;
     var n100 = n % 100;
-    if (n10 === 1 && n100 !== 11) return "комплекс";
-    if (n10 >= 2 && n10 <= 4 && (n100 < 12 || n100 > 14)) return "комплекса";
-    return "комплексов";
+    if (n10 === 1 && n100 !== 11) return "пример";
+    if (n10 >= 2 && n10 <= 4 && (n100 < 12 || n100 > 14)) return "примера";
+    return "примеров";
   }
 
   function countText(n) {
     var n10 = n % 10;
     var n100 = n % 100;
-    if (n10 === 1 && n100 !== 11) return "Показан " + n + " комплекс";
-    if (n10 >= 2 && n10 <= 4 && (n100 < 12 || n100 > 14)) return "Показаны " + n + " комплекса";
-    return "Показано " + n + " комплексов";
+    if (n10 === 1 && n100 !== 11) return "Показан " + n + " пример";
+    if (n10 >= 2 && n10 <= 4 && (n100 < 12 || n100 > 14)) return "Показаны " + n + " примера";
+    return "Показано " + n + " примеров";
   }
 
   function matchLead(n) {
-    if (n % 10 === 1 && n % 100 !== 11) return "Подходит " + n + " " + complexesWord(n);
-    return "Подходят " + n + " " + complexesWord(n);
+    if (n % 10 === 1 && n % 100 !== 11) return "Подходит " + n + " " + examplesWord(n);
+    return "Подходят " + n + " " + examplesWord(n);
   }
 
   function selectedLabel(name) {
@@ -134,9 +134,9 @@
       var locationText = locationLabels[state.location] || "любая локация";
       var visible = cards.filter(function (card) { return !card.hidden; }).length;
       var sentence = visible
-        ? matchLead(visible) + " — бюджет: " + budgetText + ", локация: " + locationText + "."
-        : "В каталоге нет комплекса с таким бюджетом и локацией.";
-      if (rooms) sentence += " Комнаты: " + rooms + ". Это пожелание уйдёт партнёру, в карточках комнаты не указаны.";
+        ? matchLead(visible) + " под бюджет " + budgetText + " и локацию «" + locationText + "»."
+        : "Среди примеров нет жилого комплекса с таким бюджетом и локацией.";
+      if (rooms && rooms !== "не важно") sentence += " Комнаты: " + rooms + " — передадим партнёру как пожелание.";
 
       window.SITE_LEAD_DRAFT = {
         budget: budgetText,

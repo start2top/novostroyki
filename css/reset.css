@@ -66,6 +66,7 @@ p {
 
 dialog {
   max-width: calc(100% - 1.5rem);
+  margin: auto;
   padding: 0;
   border: 0;
   background: transparent;
