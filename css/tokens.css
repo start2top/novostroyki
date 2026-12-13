@@ -1,0 +1,46 @@
+:root {
+  --color-bg: #f3efe8;
+  --color-bg-warm: #e7dccb;
+  --color-surface: #fffcf8;
+  --color-ink: #1c1916;
+  --color-ink-soft: #4a453f;
+  --color-line: #ddd4c8;
+  --color-bronze: #6b4e32;
+  --color-bronze-dark: #4e3824;
+  --color-bronze-soft: #f0e4d4;
+  --color-danger: #8c2f2f;
+  --color-danger-soft: #f8ecec;
+  --color-ok: #1f5c40;
+  --color-ok-soft: #e7f2ec;
+  --color-pending: #6b4e32;
+  --shadow-card: 0 18px 40px rgba(48, 32, 16, 0.07);
+  --radius-md: 20px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-section: clamp(4.5rem, 8vw, 7.25rem);
+  --container: min(72rem, calc(100% - 2rem));
+  --measure: 38rem;
+  --header-height: 4.5rem;
+  --font-serif: "Literata", "Iowan Old Style", Palatino, Georgia, serif;
+  --font-sans: Manrope, "Segoe UI", sans-serif;
+  --transition: 0.2s ease;
+  --focus: 2px solid var(--color-bronze);
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --container: min(72rem, calc(100% - 3rem));
+  }
+}
+
+@media (min-width: 90rem) {
+  :root {
+    --container: min(75rem, calc(100% - 5rem));
+  }
+}

@@ -1,0 +1,23 @@
+.purchase__panel {
+  display: grid;
+  gap: var(--space-md);
+  max-width: 46rem;
+  padding: var(--space-lg);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+}
+
+.purchase__panel p {
+  color: var(--color-ink-soft);
+}
+
+.purchase__panel a {
+  color: var(--color-bronze-dark);
+  font-weight: 700;
+}
+
+@media (min-width: 48rem) {
+  .purchase__panel {
+    padding: var(--space-xl);
+  }
+}
