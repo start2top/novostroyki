@@ -5,8 +5,13 @@
 }
 
 .faq__item {
-  background: var(--color-surface);
-  border-radius: var(--radius-sm);
+  background: transparent;
+  border-top: 1px solid var(--color-line);
+  border-radius: 0;
+}
+
+.faq__item:last-child {
+  border-bottom: 1px solid var(--color-line);
 }
 
 .faq__item summary {

@@ -4,11 +4,10 @@
   z-index: var(--z-header);
   background: var(--color-bg);
   border-bottom: 1px solid var(--color-line);
-  transition: box-shadow var(--duration-mid) ease;
 }
 
 .header.is-stuck {
-  box-shadow: var(--shadow-header);
+  background: var(--color-bg);
 }
 
 .header__inner {
@@ -28,8 +27,10 @@
   gap: 0.7rem;
   min-height: var(--size-touch);
   color: var(--color-ink);
-  font-weight: 700;
-  letter-spacing: -0.03em;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
   text-decoration: none;
 }
 

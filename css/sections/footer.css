@@ -4,7 +4,7 @@
 
 .footer {
   padding-block: var(--space-xl);
-  background: var(--color-bronze-dark);
+  background: var(--color-ink);
   color: var(--color-on-dark);
 }
 

@@ -1,7 +1,6 @@
 .form-card {
   padding: var(--space-lg);
   background: var(--color-surface);
-  border: 1px solid var(--color-line);
   border-radius: var(--radius-md);
 }
 

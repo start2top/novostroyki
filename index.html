@@ -19,11 +19,11 @@
   <meta name="twitter:title" content="Новостройки Оренбурга: подбор квартиры в ЖК">
   <meta name="twitter:description" content="Подбор квартиры в новостройке Оренбурга. Примеры ЖК: «Дубки», «Птицы», «Новое Оренбуржье», «Европа-Азия». Цены от 3,3 млн ₽.">
   <meta name="twitter:image" content="https://example.com/assets/images/hero.png">
-  <meta name="theme-color" content="#f3efe8">
+  <meta name="theme-color" content="#F3F0E8">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Literata:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
@@ -198,27 +198,42 @@
 
   <main id="content">
     <section class="hero">
-      <div class="container hero__grid">
-        <div class="hero__copy">
-          <p class="kicker">Жильё в Оренбурге</p>
-          <h1>Подберём квартиру в новостройке Оренбурга</h1>
-          <p class="hero__benefit">Сравним предложения застройщиков в одном месте</p>
-          <div class="hero__actions">
-            <button class="btn btn--primary hero__cta" type="button" data-open-lead data-source="header">Подобрать квартиру</button>
-            <p class="hero__note">Бесплатно · Без обязательств</p>
-            <a class="btn btn--ghost" href="#novostroyki">Смотреть новостройки</a>
-          </div>
-          <p class="hero__lead">Примеры ЖК: «Дубки», «Птицы», «Новое Оренбуржье», «Европа-Азия». Напишите, что ищете —  мы для вас подберём полходящий объект.</p>
-        </div>
+      <div class="hero__cover">
         <figure class="hero__figure">
           <div class="hero__photo">
             <img src="assets/images/hero.png" alt="Визуализация жилого комплекса в Оренбурге: дома над торговой галереей">
-            <svg class="hero__corner hero__corner--tl" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 2H2v20"></path></svg>
-            <svg class="hero__corner hero__corner--tr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 2H2v20"></path></svg>
-            <svg class="hero__corner hero__corner--br" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 2H2v20"></path></svg>
-            <svg class="hero__corner hero__corner--bl" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 2H2v20"></path></svg>
+            <p class="hero__photo-aside">Места<br>люди<br>дом</p>
+            <p class="hero__caption">Оренбург · визуализация</p>
           </div>
         </figure>
+        <div class="hero__panel">
+          <div class="hero__panel-inner">
+            <p class="kicker">Жильё в Оренбурге</p>
+            <h1>Подберём квартиру в новостройке Оренбурга</h1>
+            <p class="hero__benefit">Сравним предложения застройщиков в одном месте</p>
+            <p class="hero__lead">Примеры ЖК: «Дубки», «Птицы», «Новое Оренбуржье», «Европа-Азия». Напишите, что ищете — мы для вас подберём подходящий объект.</p>
+            <div class="hero__actions">
+              <button class="btn btn--primary hero__cta" type="button" data-open-lead data-source="header">Подобрать квартиру</button>
+              <a class="btn btn--ghost" href="#novostroyki">Смотреть новостройки</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <ul class="hero__facts">
+          <li>
+            <span class="hero__fact-value">3,3</span>
+            <span class="hero__fact-label">млн ₽, нижний ориентир</span>
+          </li>
+          <li>
+            <span class="hero__fact-value">1 заявка</span>
+            <span class="hero__fact-label">вместо обхода всех застройщиков</span>
+          </li>
+          <li>
+            <span class="hero__fact-value">Свой список</span>
+            <span class="hero__fact-label">только ЖК под сумму и район</span>
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -436,7 +451,7 @@
       <div class="container">
         <header class="section__head">
           <p class="kicker">Зачем этот сайт</p>
-          <h2>Можно не обходить отделы продаж по одному</h2>
+          <h2>Можно не обходить всех застройщиков по одному</h2>
         </header>
         <div class="grid-4">
           <article class="advantage">
@@ -568,7 +583,7 @@
 
           <div class="quiz__step" data-quiz-step>
             <h3>Куда написать или позвонить?</h3>
-            <p class="form__outcome">После отправки перезвонят с ЖК, которые пересекаются с суммой и районом. Бронь и договор — только у застройщика.</p>
+            <p class="form__outcome">После отправки мы свяжемся с вами и предложим самое подходящее решение</p>
             <div class="form__fields">
               <div class="field">
                 <label for="quiz-name">Имя</label>
@@ -596,7 +611,6 @@
             <button class="btn btn--primary" type="submit" data-quiz-submit hidden>Получить варианты</button>
           </div>
           <p class="form__status" data-status role="status"></p>
-          <p class="form__hint">Бесплатно · Без обязательств</p>
           <noscript><p class="fine">Без JavaScript форма не отправит заявку. Пока приём не подключён, данные с этой страницы никуда не уходят.</p></noscript>
         </form>
       </div>
@@ -641,7 +655,6 @@
               <button class="btn btn--primary" type="submit">Получить подборку</button>
             </div>
             <p class="form__status" data-status role="status"></p>
-            <p class="form__hint">Бесплатно · Без обязательств</p>
           </form>
         </div>
       </div>
@@ -699,6 +712,7 @@
     </section>
     </div>
 
+    <div class="band">
     <section class="section final" id="zayavka">
       <div class="container final__grid">
         <div>
@@ -733,12 +747,13 @@
               <button class="btn btn--primary" type="submit">Жду звонка</button>
             </div>
             <p class="form__status" data-status role="status"></p>
-            <p class="form__hint">Бесплатно · Без обязательств</p>
+            <p class="form__hint"></p>
             <noscript><p class="fine">Без JavaScript заявка не отправится. Включите его в браузере. Телефон для звонка появится в подвале перед запуском.</p></noscript>
           </form>
         </div>
       </div>
     </section>
+    </div>
   </main>
 
   <footer class="footer">

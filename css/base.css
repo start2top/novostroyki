@@ -4,7 +4,7 @@ html {
   color: var(--color-ink);
   font-family: var(--font-sans);
   font-size: 100%;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 body {
@@ -18,6 +18,7 @@ body {
 @media (min-width: 48rem) {
   body {
     padding-bottom: 0;
+    font-size: var(--text-body);
   }
 }
 
@@ -54,25 +55,26 @@ h1,
 h2,
 h3 {
   font-family: var(--font-serif);
-  font-weight: 600;
-  letter-spacing: -0.03em;
-  line-height: 1.12;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  color: var(--color-ink);
 }
 
 h1 {
-  font-size: clamp(2.15rem, 5vw, 4.5rem);
+  font-size: var(--text-hero);
 }
 
 h2 {
-  font-size: clamp(1.85rem, 3.4vw, 3rem);
+  font-size: var(--text-h2);
 }
 
 h3 {
-  font-size: clamp(1.45rem, 2vw, 1.85rem);
+  font-size: var(--text-h3);
 }
 
 p {
-  color: var(--color-ink-soft);
+  color: var(--color-ink);
 }
 
 a {
@@ -81,10 +83,11 @@ a {
 
 .kicker {
   margin-bottom: var(--space-sm);
-  color: var(--color-bronze);
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
+  color: var(--color-caption);
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
+  font-weight: 500;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
 }
 
@@ -105,20 +108,25 @@ a {
   align-items: center;
   justify-content: center;
   min-height: var(--size-touch);
-  padding: 0.7rem 1.15rem;
+  padding: 0.7rem 1.25rem;
   border: 1px solid transparent;
   border-radius: var(--radius-pill);
-  font-size: 0.98rem;
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
   font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   line-height: 1.2;
   text-align: center;
   text-decoration: none;
   gap: 0.35rem;
-  transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition);
+  box-shadow: none;
+  background-image: none;
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
 }
 
 .btn--primary {
-  background: var(--color-bronze-dark);
+  background: var(--color-bronze);
   color: var(--color-white);
 }
 
@@ -131,6 +139,9 @@ a {
 .btn--ghost {
   background: transparent;
   color: var(--color-ink);
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 500;
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
@@ -152,22 +163,18 @@ a {
 
 @media (hover: hover) {
   .btn--primary:hover {
-    background: var(--color-bronze-darker);
+    background: var(--color-bronze-dark);
   }
 
   .btn--secondary:hover {
     border-color: var(--color-bronze);
-    color: var(--color-bronze-dark);
+    color: var(--color-bronze);
   }
 }
 
-.btn:active {
-  transform: translateY(1px);
-}
-
 .fine {
-  color: var(--color-ink-soft);
-  font-size: 0.92rem;
+  color: var(--color-caption);
+  font-size: var(--text-caption);
 }
 
 .prose {
@@ -177,17 +184,17 @@ a {
 }
 
 .prose h1 {
-  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-size: clamp(2.5rem, 5vw, 3.75rem);
 }
 
 .prose h2 {
   margin-top: var(--space-md);
-  font-size: 1.55rem;
+  font-size: 1.85rem;
 }
 
 .prose p,
 .prose li {
-  color: var(--color-ink-soft);
+  color: var(--color-ink);
 }
 
 .prose ul {
@@ -198,14 +205,13 @@ a {
 }
 
 .prose a {
-  color: var(--color-bronze-dark);
+  color: var(--color-bronze);
 }
 
 .notice {
   padding: var(--space-md);
-  border: 1px solid var(--color-line);
-  border-radius: var(--radius-sm);
-  background: var(--color-bronze-soft);
+  border-top: 1px solid var(--color-line);
+  background: var(--color-bg-warm);
   color: var(--color-ink);
 }
 

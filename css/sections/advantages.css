@@ -27,11 +27,11 @@
 }
 
 .advantage h3 {
-  font-size: 1.45rem;
+  font-size: var(--text-h3);
 }
 
 .advantage p {
-  color: var(--color-ink-soft);
+  color: var(--color-ink);
 }
 
 @media (hover: hover) {
