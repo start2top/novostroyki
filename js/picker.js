@@ -36,8 +36,8 @@ export function initPicker(catalog) {
     const visible = cards.filter(function (card) { return !card.hidden; }).length;
     let sentence = visible
       ? matchLead(visible) + " под бюджет " + budgetText + " и локацию «" + locationText + "»."
-      : "Среди примеров нет жилого комплекса с таким бюджетом и локацией.";
-    if (rooms && rooms !== "не важно") sentence += " Комнаты: " + rooms + " — укажем в заявке.";
+      : "По этим параметрам в подборке пока нет подходящего комплекса. Оставьте заявку — подберём варианты лично.";
+    if (rooms && rooms !== "не важно") sentence += " Комнаты: " + rooms + " — учтём при подборе.";
 
     setLeadDraft({
       budget: budgetText,
