@@ -36,31 +36,30 @@
 
 .hero__figure {
   margin: 0;
+}
+
+.hero__photo {
+  position: relative;
+  aspect-ratio: 4 / 3;
   overflow: hidden;
   background: var(--color-bg-warm);
   border-radius: var(--radius-md);
 }
 
-.hero__figure img {
+.hero__photo img {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: min(68vw, 28rem);
+  height: 100%;
+  max-width: none;
   object-fit: cover;
-}
-
-.hero__figure figcaption {
-  padding: var(--space-md) var(--space-lg) var(--space-lg);
-  color: var(--color-bronze-dark);
-  font-size: 0.95rem;
+  object-position: center;
 }
 
 @media (min-width: 64rem) {
   .hero__grid {
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
     gap: clamp(2rem, 4vw, 4.5rem);
-    align-items: end;
-  }
-
-  .hero__figure img {
-    height: 36rem;
+    align-items: center;
   }
 }

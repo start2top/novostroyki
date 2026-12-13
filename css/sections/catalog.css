@@ -73,29 +73,32 @@
   transition: transform var(--transition), box-shadow var(--transition);
 }
 
-.complex__media {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  min-height: 13rem;
-  padding: var(--space-lg);
+.complex__media,
+.complex__shot {
+  position: relative;
+  overflow: hidden;
   background: var(--color-bg-warm);
 }
 
-.complex__media span {
-  color: var(--color-bronze-dark);
-  font-size: 0.85rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+.complex__media {
+  aspect-ratio: 4 / 3;
 }
 
-.complex__media strong {
-  font-family: var(--font-serif);
-  font-size: clamp(2rem, 3vw, 2.6rem);
-  font-weight: 600;
-  letter-spacing: -0.03em;
-  line-height: 1;
+.complex__shot {
+  aspect-ratio: 16 / 10;
+  margin-top: var(--space-md);
+  border-radius: var(--radius-sm);
+}
+
+.complex__media img,
+.complex__shot img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center 40%;
 }
 
 .complex--pticy .complex__media {
@@ -203,11 +206,5 @@
 @media (min-width: 48rem) {
   .catalog__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 90rem) {
-  .complex__media {
-    min-height: 15rem;
   }
 }
